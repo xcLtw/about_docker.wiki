@@ -3,10 +3,10 @@
 ``sudo groupadd docker``
 - Add $User to the docker group,notice $User should match the user's your wanted.  
 Check current user:  
-``whoami``
+``whoami``  
 Add user:  
 ``sudo gpasswd -a $User docker``
-- Active the change to groups
+- Active the change to groups  
 ``newgrp docker``
 - Check for that  
 ``docker images`` or
