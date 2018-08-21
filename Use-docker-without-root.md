@@ -11,3 +11,9 @@ Add user:
 - Check for that  
 ``docker images`` or
 ``docker run hello-world``
+***
+20180821.add
+The method before don't work for another terminal window,or after you log out. WILL Lose the group docker  
+SO, `` sudo usermod -aG docker $USER`` ,use it ,log out/in ,it seem work fine until now..
+
+
